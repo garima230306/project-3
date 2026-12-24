@@ -21,7 +21,7 @@ async function addTask() {
     if (!title || !deadline) {
         alert("Please fill all fields!");
         return;
-    }
+    }...
 
     try {
         const response = await fetch(API, {
