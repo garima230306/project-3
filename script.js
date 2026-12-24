@@ -8,7 +8,7 @@ async function getTasks() {
 
         displayTasks(tasks);
         updateDashboard(tasks);
-    } catch (error) {,,,,,,
+    } catch (error) {,,,,,
         console.error("Error loading tasks:", error);
     }
 }
