@@ -11,7 +11,7 @@ async function getTasks() {
     } catch (error) {,,
         console.error("Error loading tasks:", error);
     }
-}
+},,
 
 async function addTask() {
     const title = document.getElementById("title").value;
