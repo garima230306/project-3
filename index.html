@@ -1,0 +1,55 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskMate - Student Planner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>TaskMate</h1>
+        <p>Your Personal Study Planner</p>
+    </header>
+
+    <main>
+        <section class="dashboard">
+            <div class="card">
+                <h3>Total Tasks</h3>
+                <p id="total">0</p>
+            </div>
+            <div class="card">
+                <h3>Completed</h3>
+                <p id="completed">0</p>
+            </div>
+            <div class="card">
+                <h3>Pending</h3>
+                <p id="pending">0</p>
+            </div>
+        </section>
+
+        <section class="task-form">
+            <h2>Add New Task</h2>
+            <input type="text" id="title" placeholder="Enter task name">
+            <input type="date" id="deadline">
+
+            <select id="priority">
+                <option value="Low">Low</option>
+                <option value="Medium">Medium</option>
+                <option value="High">High</option>
+            </select>
+
+            <button onclick="addTask()">Add Task</button>
+        </section>
+
+        <section>
+            <h2>My Tasks</h2>
+            <div id="taskList"></div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
