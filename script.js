@@ -44,7 +44,7 @@ async function addTask() {
         getTasks();
     } catch (error) {
         alert(error.message);
-    },,,,,,,,
+    },,,,,,,
 }
 
 function displayTasks(tasks) {
